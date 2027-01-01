@@ -1,4 +1,5 @@
-kurigram
+Kurigram
+tgcrypto
 requests
 cloudscraper
 beautifulsoup4==4.12.2
